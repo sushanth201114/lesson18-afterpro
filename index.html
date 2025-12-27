@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Declares the character encoding as UTF-8 (supports almost all characters). -->
+
+    <meta charset="utf-8">
+
+    <!-- Sets the viewport to the device width, and the zoom level to 1.0. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Links to the Bootstrap CSS file. -->
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <!-- Links to the jQuery library. -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <!-- Links to the Bootstrap JavaScript file. -->
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>scroll</title>
+    <style>
+        body {
+            position: relative
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        #section1 {
+            padding-top: 50px;
+            height: 500px;
+            color: rgb(180, 240, 14);
+            background-color: brown;
+        }
+
+        #section2 {
+            padding-top: 50px;
+            height: 500px;
+            color: rgb(223, 60, 11);
+            background-color: rgb(32, 9, 235);
+        }
+
+        #section3 {
+            padding-top: 50px;
+            height: 500px;
+            color: rgb(245, 245, 245);
+            background-color: goldenrod;
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-target=".navbar" data-offset="50">
+
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+
+        <div class="container-fluid">
+
+            <div class="navbar-header">
+
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+
+                    <span class="icon-bar"></span>
+
+                    <span class="icon-bar"></span>
+
+                    <span class="icon-bar"></span>
+
+                </button>
+
+                <a class="navbar-brand" href="#">anime</a>
+
+            </div>
+
+            <div>
+
+                <div class="collapse navbar-collapse" id="myNavbar">
+
+                    <ul class="nav navbar-nav">
+
+                        <li><a href="#section1">jjk</a></li>
+
+                        <li><a href="#section2">dragonball</a></li>
+
+                        <li><a href="#section3">one punch man</a></li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <div id="section1" class="container-fluid">
+        <h1>jujutsu kaisen</h1>
+        <h3>JJK stands for Jujutsu Kaisen, a popular Japanese dark fantasy manga and anime series by Gege Akutami about high
+        schooler Yuji Itadori joining Jujutsu Sorcerers to fight Curses (supernatural beings born from negative human emotions)
+        after becoming a host for the powerful Curse Ryomen Sukuna. It's known for its thrilling action, unique power system</h3>
+    </div>
+
+    <div id="section2" class="container-fluid">
+        <h1>dragonball</h1>
+        <h5>Dragon Ball is a hugely popular Japanese media franchise by Akira Toriyama, starting as a manga in 1984, following the
+        martial arts adventures of Son Goku from childhood to adulthood as he trains, protects Earth, and gathers magical Dragon
+        Balls that grant wishes</h5>
+    </div>
+
+    <div id="section3" class="container-fluid">
+        <h1>one punch man</h1>
+        <h4>One-Punch Man (OPM) is about Saitama, a hero who can defeat any enemy with a single punch, leading to a deep sense of
+        boredom and existential crisis as he seeks a worthy challenge in a world of monsters and heroes, joining the Hero
+        Association with his cyborg disciple Genos, exploring themes of power, heroism, and the mundane struggle for meaning</h4>
+    </div>
+
+</body>
+
+</html>
